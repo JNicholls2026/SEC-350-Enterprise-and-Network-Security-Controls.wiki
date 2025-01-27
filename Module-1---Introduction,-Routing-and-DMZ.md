@@ -1,5 +1,5 @@
-### VYOS Commands
+### [[VYOS Commands]]
 
-### RSYSLOG SetUp
+### [[RSYSLOG SetUp]]
 
-### Lab 1.1 - Routing and DMZ
+### [[Lab 1.1 - Routing and DMZ]]
