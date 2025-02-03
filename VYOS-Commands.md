@@ -1,3 +1,5 @@
+## Lab 1.1 - Routing & DMZ
+
 ### Setting the Hostname
 
 ```
@@ -58,6 +60,32 @@ set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 172.16.50.0/29
 
 set nat source rule 10 translation address masquerade
+
+commit
+
+save
+```
+
+## Lab 2.2 - SysLog Organization on log01
+
+### Change Password
+
+```
+configure
+
+set system login user vyos authentication plaintext-password NewPassword
+
+commit
+
+save
+```
+
+### RSYSLOG Config
+
+```
+configure
+
+set sytem syslog host 172.16.50.5 facility authpriv level info
 
 commit
 
