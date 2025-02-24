@@ -56,3 +56,21 @@ Deliverable 2:  Take a screenshot similar to the one below that shows a failed w
 Deliverable 5:  Submit a screenshot showing a LAN-TO-WAN browsing session between wks01 and champlain.edu
 
 ![image](https://github.com/user-attachments/assets/bb51558d-4514-4083-b572-3e40bd9f6840)
+
+![image](https://github.com/user-attachments/assets/c3f8a88a-88fb-4148-98f7-9f43393dee56)
+
+Deliverable 6:  Screenshot showing web session between wks01 and web01.
+
+![image](https://github.com/user-attachments/assets/d8db34fd-713a-4271-beb4-a1d55a13d58e)
+
+Deliverable 7.  ssh into web01 from using the username testwazuhafterfirewall.  Attempt this until the session is closed by web01. Provide a screenshot similar to the one below that shows a related security event in wazuh, after fw1 was configured.
+
+![image](https://github.com/user-attachments/assets/00d69653-c69d-420a-b1c3-eaf024f982c5)
+
+![image](https://github.com/user-attachments/assets/bec2ca55-0605-4319-b16e-976a3cde1d05)
+
+![image](https://github.com/user-attachments/assets/6aca09a3-aa17-4d2d-b1da-365601f7039e)
+
+![image](https://github.com/user-attachments/assets/d9170c33-e8a3-4625-bbb9-5a1176885cea)
+
+![image](https://github.com/user-attachments/assets/01da5081-7d86-48f6-bc69-514fa2bd018c)
