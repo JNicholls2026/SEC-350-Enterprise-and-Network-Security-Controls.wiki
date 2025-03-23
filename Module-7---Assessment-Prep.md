@@ -55,5 +55,5 @@ nginx stores its static pages in /var/www/html just like apache so this makes th
 ```
 sudo apt-get update
 
-sudo
+sudo apt install 
 ```
