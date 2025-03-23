@@ -45,3 +45,15 @@ sudo apt install nginx
 nginx stores its static pages in /var/www/html just like apache so this makes the basic web setup pretty simple
 
 [index.html](https://github.com/JNicholls2026/SEC-350-Enterprise-and-Network-Security-Controls/blob/main/Midterm/index.html)
+
+## traveler02 config
+
+![{9C8D936F-FAA1-4503-805D-1F851FE0B2F2}](https://github.com/user-attachments/assets/e78a0a91-794a-4fae-bdcb-6eba2ec96762)
+
+## dhcp02 config
+
+```
+sudo apt-get update
+
+sudo
+```
