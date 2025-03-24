@@ -26,6 +26,7 @@ Refer to:
 
 [fw01-james.config.week3](https://github.com/JNicholls2026/SEC-350-Enterprise-and-Network-Security-Controls/blob/main/fw01-james.config.week3.txt)
 
+[fw-mgmt-james.config.week3](https://github.com/JNicholls2026/SEC-350-Enterprise-and-Network-Security-Controls/blob/main/fw-mgmt-james.config.week3.txt)
 ## nginx02 Config
 
 ### Configure Netplan
