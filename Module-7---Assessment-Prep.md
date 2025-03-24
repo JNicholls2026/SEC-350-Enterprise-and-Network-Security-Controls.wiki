@@ -51,6 +51,14 @@ nginx stores its static pages in /var/www/html just like apache so this makes th
 
 ![{9C8D936F-FAA1-4503-805D-1F851FE0B2F2}](https://github.com/user-attachments/assets/e78a0a91-794a-4fae-bdcb-6eba2ec96762)
 
+keygen:
+
+```
+ssh-keygen -t rsa
+
+scp C:\Users\champuser\.ssh\id_rsa.pub james@172.16.200.10:/home/james/.ssh/travel.pub
+```
+
 ## dhcp02 config
 
 ### Configure netplan
