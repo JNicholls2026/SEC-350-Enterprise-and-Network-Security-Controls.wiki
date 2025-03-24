@@ -74,3 +74,9 @@ sudo apt install isc-dhcp-server
 ![{F07F13AC-696A-49BF-AA2F-6B9346FDA7DC}](https://github.com/user-attachments/assets/25436143-6a65-48cf-9ba1-56847df814c6)
 
 ![{CEED9C70-FAC0-4A95-AF2A-9140F6DF4D70}](https://github.com/user-attachments/assets/7f9e3e44-e8b4-4060-aae7-38dc4668178f)
+
+## Final FW Configs
+
+[fw01-final-config](https://github.com/JNicholls2026/SEC-350-Enterprise-and-Network-Security-Controls/blob/main/netconfig-fw01-midterm)
+
+[fw-mgmt-final-config](https://github.com/JNicholls2026/SEC-350-Enterprise-and-Network-Security-Controls/blob/main/netconfig-fw-mgmt-midterm)
