@@ -35,3 +35,7 @@ SSH Keygen
 ssh-keygen -f .\.ssh\jump-james
 type C:\Users\jnicholls\.ssh\jump-james.pub | ssh james@10.0.17.124 "cat >> key"
 ```
+
+Reflection:
+
+The part of this assignment that gave me issues was the wazuh agent portion. This is because putting an agent on the box that is running the manager will mess up the entire manager.
